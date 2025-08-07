@@ -1,5 +1,5 @@
-import Image from "next/image";
+const HomePage = () => {
+  return <div>HomePage</div>;
+};
 
-export default function Home() {
-  return <h1>Home</h1>;
-}
+export default HomePage;
